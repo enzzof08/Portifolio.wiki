@@ -1,4 +1,4 @@
-1. # Termo de Abertura de Projeto
+# Termo de Abertura de Projeto
 
 <table>
   <thead>
@@ -19,10 +19,8 @@
       </td>
     </tr>
 ---
-2. # #  Objetivo
+# #  Objetivo
 - Sistema para conexão e gestão de voluntariado sustentável para os alunos;
-- Lógica de cálculo para mensurar os Créditos Verdes;
-- Funcionalidade baseada no conhecimento da turma em projetos (ex: calculadora de IMC);
-- Persistência e segurança dos dados.
+
 ---
 
