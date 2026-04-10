@@ -33,7 +33,7 @@
 ***
 
 ## Justificativa do Projeto
-- Criar um portfólio para demonstrar habilidades técnicas.
+- Criar um portifólio para demonstrar habilidades técnicas.
 - Apresentar projetos desenvolvidos e facilitar oportunidades profissionais.
 
 
@@ -72,7 +72,7 @@
 - Aluno (desenvolvedor);
 - Professor;
 - Recrutadores;
-- Visitantes do portfólio;
+- Visitantes do portifólio;
 
 
 ***
@@ -83,7 +83,7 @@
 - Dificuldade na construção do layout ou erros no código.
 - Plano B: Utilizar templates simples e consultar documentação.
 ### Risco de Prazo
-- Atrasos no desenvolvimento das seções do portfólio.
+- Atrasos no desenvolvimento das seções do portifólio.
 - Plano B: Reduzir complexidade visual e focar no essencial.
 ### Risco de Recursos
 - Falta de conhecimento em alguma tecnologia.
@@ -94,7 +94,7 @@
 
 ## Entregáveis
 ### Código Fonte
-- Arquivos em HTML e CSS contendo toda a estrutura e estilização do portfólio.
+- Arquivos em HTML e CSS contendo toda a estrutura e estilização do portifólio.
 ### Documentação
 - Wiki do projeto com o TAP, contendo objetivo, escopo, riscos e organização.
 ### Página Web Publicada
