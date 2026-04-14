@@ -114,23 +114,23 @@
   <tbody>
     <tr>
       <td>Planejamento concluído</td>
-      <td>10/04/2026</td>
+      <td>07/04/2026</td>
     </tr>
     <tr>
       <td>Estrutura do site criada</td>
-      <td>12/04/2026</td>
+      <td>08/04/2026</td>
     </tr>
     <tr>
       <td>Conteúdo inserido</td>
-      <td>14/04/2026</td>
+      <td>10/04/2026</td>
     </tr>
     <tr>
       <td>Estilização finalizada</td>
-      <td>16/04/2026</td>
+      <td>11/04/2026</td>
     </tr>
     <tr>
       <td>Deploy realizado</td>
-      <td>18/04/2026</td>
+      <td>11/04/2026</td>
     </tr>
   </tbody>
 </table>
